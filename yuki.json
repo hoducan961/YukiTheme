@@ -61,7 +61,7 @@
         "BLACK_500": "#000000"
     },
     "background": {
-      "blur": "0.1",
+      "blur": "0.75",
       "url": "https://raw.githubusercontent.com/hoducan961/YukiTheme/refs/heads/main/Sukhoi-35.jpg"
     },
     "spec": 2
