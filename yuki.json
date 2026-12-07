@@ -1,0 +1,163 @@
+{
+    "name": "Yuki",
+    "description": "Yuki Theme V1.0.0_1027-678-9846",
+    "authors": [
+        {
+            "name": "hoducan961",
+            "id": "150268846582"
+        }
+    ],
+    "semanticColors": {
+        "HEADER_PRIMARY": [
+            "#FFFFFF"
+        ],
+        "HEADER_SECONDARY": [
+            "#FFFFFF"
+        ],
+        "TEXT_NORMAL": [
+            "#FFFFFF"
+        ],
+        "TEXT_MUTED": [
+            "#FFFFFF"
+        ],
+        "MOBILE_TEXT_HEADING_PRIMARY": [
+            "#FFFFFF"
+        ],
+        "INTERACTIVE_HOVER": [
+            "#3A3A3A"
+        ],
+        "INTERACTIVE_ACTIVE": [
+            "#FFFFFF"
+        ],
+        "INTERACTIVE_MUTED": [
+            "#FFFFFF"
+        ],
+        "BACKGROUND_PRIMARY": [
+            "#1A1A1A"
+        ],
+        "BACKGROUND_SECONDARY": [
+            "#232323"
+        ],
+        "BACKGROUND_SECONDARY_ALT": [
+            "#1F1F1F"
+        ],
+        "BACKGROUND_SURFACE_HIGH": [
+            "#1F1F1F"
+        ],
+        "CARD_BACKGROUND_DEFAULT": [
+            "#1F1F1F"
+        ],
+        "BACKGROUND_TERTIARY": [
+            "#1F1F1F"
+        ],
+        "BACKGROUND_ACCENT": [
+            "#2A2A2A"
+        ],
+        "BACKGROUND_FLOATING": [
+            "#2A2A2A"
+        ],
+        "BACKGROUND_MOBILE_PRIMARY": [
+            "#0D0D0D"
+        ],
+        "BACKGROUND_MOBILE_SECONDARY": [
+            "#0D0D0D"
+        ],
+        "BACKGROUND_NESTED_FLOATING": [
+            "#2A2A2A"
+        ],
+        "BACKGROUND_MESSAGE_HOVER": [
+            "#1F1F1F"
+        ],
+        "BACKGROUND_MODIFIER_HOVER": [
+            "#1F1F1F"
+        ],
+        "BACKGROUND_MODIFIER_ACTIVE": [
+            "#2A2A2A"
+        ],
+        "BACKGROUND_MODIFIER_SELECTED": [
+            "#2A2A2A"
+        ],
+        "BACKGROUND_MODIFIER_ACCENT": [
+            "#2A2A2A"
+        ],
+        "SCROLLBAR_THIN_THUMB": [
+            "#1F1F1F"
+        ],
+        "SCROLLBAR_THIN_TRACK": [
+            "transparent"
+        ],
+        "SCROLLBAR_AUTO_THUMB": [
+            "#3D3D3D"
+        ],
+        "SCROLLBAR_AUTO_TRACK": [
+            "#3D3D3D"
+        ],
+        "CHANNELTEXTAREA_BACKGROUND": [
+            "#1F1F1F"
+        ],
+        "CHANNELS_DEFAULT": [
+            "#FFFFFF"
+        ],
+        "TEXT_LINK": [
+            "#FFFFFF"
+        ],
+        "TEXT_DANGER": [
+            "#FFFFFF"
+        ],
+        "KEYBOARD": [
+            "#121212"
+        ],
+        "BG_BACKDROP": [
+            "#000000B2"
+        ],
+        "REDESIGN_BUTTON_SECONDARY_BACKGROUND": [
+            "#1F1F1F"
+        ],
+        "CHANNEL_ICON": [
+            "#FFFFFF"
+        ],
+        "CHAT_BACKGROUND": [
+            "#121212"
+        ],
+        "CARD_PRIMARY_BG": [
+            "#2A2A2A"
+        ]
+    },
+    "rawColors": {
+        "PRIMARY_500": "#9E8376",
+        "PRIMARY_100": "#FFFFFF",
+        "PRIMARY_200": "#FFFFFF",
+        "PRIMARY_300": "#4A4A4A",
+        "PRIMARY_360": "#555555",
+        "PRIMARY_400": "#555555",
+        "PRIMARY_600": "#121212",
+        "PRIMARY_630": "#121212",
+        "PRIMARY_660": "#121212",
+        "PRIMARY_700": "#121212",
+        "PRIMARY_800": "#121212",
+        "BLACK_500": "#000000B2",
+        "BRAND_260": "#4A4A4A",
+        "BRAND_360": "#5A5A5A",
+        "BRAND_500": "#3D3D3D",
+        "BRAND_560": "#333333",
+        "YELLOW_300": "#5A5A5A",
+        "GREEN_600": "#FFFFFF",
+        "RED_400": "#555555",
+        "WHITE_500": "#FFFFFF",
+        "GREEN_360": "#4A4A4A",
+        "PLUM_20": "#1A1A1A",
+        "PLUM_17": "#1F1F1F",
+        "PLUM_13": "#1F1F1F",
+        "PLUM_16": "#2A2A2A",
+        "PLUM_23": "#1F1F1F"
+    },
+    "background": {
+        "blur": 0.1,
+        "url": "https://raw.githubusercontent.com/hoducan961/YukiTheme/refs/heads/main/Hiyuki_Splash_Art.webp"
+    },
+    "plus": {
+        "version": "0",
+        "iconpack": "yuki-pack"
+    },
+    "spec": 2
+}
