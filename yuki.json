@@ -1,0 +1,68 @@
+{
+    "name": "Discord Default",
+    "description": "Bảng màu Dark mặc định (cổ điển) của Discord",
+    "authors": [
+        {
+            "name": "hoducan961",
+            "id": "150268846582"
+        }
+    ],
+    "semanticColors": {
+        "HEADER_PRIMARY": ["#F2F3F5"],
+        "HEADER_SECONDARY": ["#B5BAC1"],
+        "TEXT_NORMAL": ["#DBDEE1"],
+        "TEXT_MUTED": ["#949BA4"],
+        "MOBILE_TEXT_HEADING_PRIMARY": ["#F2F3F5"],
+        "INTERACTIVE_HOVER": ["#DBDEE1"],
+        "INTERACTIVE_ACTIVE": ["#FFFFFF"],
+        "INTERACTIVE_MUTED": ["#4E5058"],
+        "BACKGROUND_PRIMARY": ["#313338"],
+        "BACKGROUND_SECONDARY": ["#2B2D31"],
+        "BACKGROUND_SECONDARY_ALT": ["#232428"],
+        "BACKGROUND_TERTIARY": ["#1E1F22"],
+        "BACKGROUND_ACCENT": ["#4E5058"],
+        "BACKGROUND_FLOATING": ["#111214"],
+        "BACKGROUND_NESTED_FLOATING": ["#2B2D31"],
+        "BACKGROUND_MOBILE_PRIMARY": ["#313338"],
+        "BACKGROUND_MOBILE_SECONDARY": ["#2B2D31"],
+        "BACKGROUND_MESSAGE_HOVER": ["#0202020F"],
+        "BACKGROUND_MODIFIER_HOVER": ["#4E50584D"],
+        "BACKGROUND_MODIFIER_ACTIVE": ["#4E50587A"],
+        "BACKGROUND_MODIFIER_SELECTED": ["#4E505899"],
+        "BACKGROUND_MODIFIER_ACCENT": ["#4E50587A"],
+        "SCROLLBAR_THIN_THUMB": ["#1A1B1E"],
+        "SCROLLBAR_THIN_TRACK": ["transparent"],
+        "SCROLLBAR_AUTO_THUMB": ["#1A1B1E"],
+        "SCROLLBAR_AUTO_TRACK": ["#2B2D31"],
+        "CHANNELTEXTAREA_BACKGROUND": ["#383A40"],
+        "CHANNELS_DEFAULT": ["#80848E"],
+        "CHANNEL_ICON": ["#80848E"],
+        "TEXT_LINK": ["#00A8FC"],
+        "TEXT_DANGER": ["#FA777C"]
+    },
+    "rawColors": {
+        "PRIMARY_100": "#F2F3F5",
+        "PRIMARY_300": "#B5BAC1",
+        "PRIMARY_360": "#949BA4",
+        "PRIMARY_400": "#80848E",
+        "PRIMARY_500": "#4E5058",
+        "PRIMARY_600": "#313338",
+        "PRIMARY_630": "#2B2D31",
+        "PRIMARY_660": "#232428",
+        "PRIMARY_700": "#1E1F22",
+        "PRIMARY_800": "#111214",
+        "BRAND_360": "#949CF7",
+        "BRAND_500": "#5865F2",
+        "BRAND_560": "#4752C4",
+        "RED_400": "#F23F42",
+        "GREEN_360": "#23A559",
+        "YELLOW_300": "#F0B232",
+        "WHITE_500": "#FFFFFF",
+        "BLACK_500": "#000000"
+    },
+    "background": {
+      "blur": "0.1",
+      "url": "https://raw.githubusercontent.com/hoducan961/YukiTheme/refs/heads/main/Sukhoi-35.jpg"
+    },
+    "spec": 2
+}
